@@ -1,0 +1,235 @@
+
+/* Removes default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== GLOBAL PAGE LOOK ===== */
+/* Applies to every page */
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+
+  /* Green → black background */
+  background: linear-gradient(
+    to bottom,
+    #1a3d2f 0%,
+    #121212 70%
+  );
+
+  min-height: 100vh;
+}
+
+/* ================= GLOBAL LAYOUT FIX ================= */
+
+/* Ensures all pages start BELOW the navbar */
+body {
+  margin: 0;
+  padding-top: 80px; /* MUST match navbar height */
+}
+
+/* ================= NAVBAR ================= */
+/* Top navigation bar */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px; /* LOCKED height */
+  background: black;
+  display: flex;
+  align-items: center; /* centers content vertically */
+  justify-content: space-between;
+  padding: 0 40px;
+  z-index: 1000;
+  line-height: 1; /* PREVENTS height jumping */
+}
+
+/* Site logo */
+.logo {
+  color: #1db954; 
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1; /* keeps logo from stretching navbar */
+}
+
+/* Navbar links */
+.navbar nav a {
+  color: #b3b3b3;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* Hover effect on navbar links */
+.navbar nav a:hover {
+  color: #1db954;
+}
+
+/* ===== PAGE CONTENT ===== */
+/* Main content spacing */
+section, main {
+  padding: 60px 40px;
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 15px;
+}
+
+/* Paragraph text */
+p {
+  color: #cccccc;
+  max-width: 700px;
+}
+
+/* Grid layout for recommendations */
+#playlistGrid {
+  display: grid; /* turns list into grid */
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px; /* space between cards */
+  margin-top: 30px;
+}
+
+.playlist-card {
+  text-align: center;
+}
+
+
+/* Styles BOTH <button> and <a class="btn"> */
+.btn {
+  display: inline-block;     /* allows padding */
+  background: #1db954;       /* green button */
+  color: black;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;     /* removes underline on links */
+  border: none;              /* removes button border */
+  cursor: pointer;
+}
+
+/* Hover effect */
+.btn:hover {
+  background: #17a44a;
+}
+
+/* Artist grid layout */
+#artistGrid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+/* Artist card */
+.artist-card {
+  background: rgba(0,0,0,0.35);
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.artist-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.artist-card h3 {
+  margin-top: 8px;
+  font-size: 14px;
+  color: white;
+}
+
+/* ===== Added for Optimization of Site ===== */
+
+/* Smooth hover effect for all buttons */
+button, .btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* Artist & playlist cards hover */
+.artist-card, .playlist-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.artist-card:hover, .playlist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Keeps content readable on large screens */
+main, section {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+/* Highlights the current page in the navbar */
+.navbar nav a.active {
+  color: #1db954;           
+  border-bottom: 2px solid #1db954;
+  padding-bottom: 4px;
+}
+/* ===== GRID PLACEHOLDER & STABILITY ===== */ /* (OPTIMIZED)
+/* Prevents layout jumping and makes empty state feel intentional */
+
+#playlistGrid,
+#artistGrid {
+  min-height: 360px;              /* Reserves space before results load */
+  display: grid;
+  align-items: center;            /* Centers loading / placeholder text */
+}
+
+/* Style loading / empty messages */
+#playlistGrid p,
+#artistGrid p {
+  text-align: center;
+  color: #b3b3b3;
+  font-style: italic;
+}
+
+/* ===== FEATURED RESULTS SECTION ===== */
+/* Visually groups API results into a clear panel */ /* (OPTIMIZED) */
+
+/* ===== FEATURED RESULTS SECTION ===== */
+/* Visually groups API results into a clear panel */
+
+#playlistGrid,
+#artistGrid {
+  background: rgba(0, 0, 0, 0.35);   /* Dark panel background */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 30px;
+  margin-top: 30px;
+}
+
+/* Section labels (no HTML changes needed) */
+#playlistGrid::before {
+  content: "🎧 Recommended Music";
+  display: block;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #1db954;
+}
+
+#artistGrid::before {
+  content: "🎤 Featured Artists";
+  display: block;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #1db954;
+}
+
+
+
+
+
+

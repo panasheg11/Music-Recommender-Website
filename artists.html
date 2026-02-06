@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TuneFinder | Artists</title>
+
+  <!-- Main site styles (same as other pages) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+ <!-- ================= NAVBAR ================= -->
+<div class="navbar">
+  <div class="logo">TuneFinder</div>
+  <nav>
+   <a href="index.html">Home</a>
+<a href="recommend.html">Recommend</a>
+<a href="artists.html" class="active">Artists</a>
+<a href="about.html">About</a>
+<a href="contact_us.html">Contact Us</a>
+
+  </nav>
+</div>
+
+
+  <!-- PAGE CONTENT -->
+  <main class="page">
+
+    <!-- Page heading -->
+    <h1>Discover Artists</h1>
+    <p>Select a genre to load artists.</p>
+
+    <!-- Genre buttons (nothing loads until one is clicked) -->
+    <div class="genre-buttons">
+      <button class="btn" onclick="loadArtists('pop')">Pop</button>
+      <button class="btn" onclick="loadArtists('indie')">Indie</button>
+      <button class="btn" onclick="loadArtists('hiphop')">Hip-Hop</button>
+      <button class="btn" onclick="loadArtists('chill')">Chill</button>
+    </div>
+
+    <!--
+      Artist grid
+      - Starts EMPTY
+      - JS injects artist cards here
+      - CSS turns this into a grid
+    -->
+    <div id="artistGrid"></div>
+
+  </main>
+
+  <!-- Main JS file -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+

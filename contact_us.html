@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- This tells the browser what characters we are using -->
+    <meta charset="UTF-8">
+
+    <!-- This helps the site scale properly on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title -->
+    <title>TuneFinder | Contact Us</title>
+
+    <!-- Link to our ONE CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+    <header class="navbar">
+        
+        <div class="logo">TuneFinder</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recommend.html">Recommend</a>
+            <a href="artists.html">Artists</a>
+            <a href="about.html">About</a>
+            <a href="contact_us.html" class="active">Contact Us</a>
+         
+        </nav>
+    </header>
+
+    <!-- ================= PAGE CONTENT ================= -->
+    <main>
+        <section>
+            <h1>Contact Us</h1>
+
+            <p>
+                Have feedback, questions, or feature ideas?<br>
+                We'd love to hear from you.
+            </p>
+
+           
+            <!-- This does NOT submit anywhere yet (front-end only for now) -->
+            <form>
+
+                <!-- Name input -->
+                <p>
+                    <label>Your Name</label><br>
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+
+                <!-- Email input -->
+                <p>
+                    <label>Your Email</label><br>
+                    <input type="email" placeholder="Enter your email" required>
+                </p>
+
+                <!-- Message input -->
+                <p>
+                    <label>Your Message</label><br>
+                    <textarea rows="5" placeholder="Type your message here..." required></textarea>
+                </p>
+
+                <!-- Submit button -->
+                <button class="btn" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Link to our ONE JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

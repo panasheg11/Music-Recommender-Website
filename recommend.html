@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- This tells the browser what characters we are using -->
+  <meta charset="UTF-8">
+
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <title>TuneFinder | Recommend</title>
+
+  <!-- Link to your existing CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<header class="navbar">
+ 
+  <div class="logo">TuneFinder</div>
+
+  <nav>
+  <a href="index.html">Home</a>
+<a href="recommend.html" class="active">Recommend</a>
+<a href="artists.html">Artists</a>
+<a href="about.html">About</a>
+<a href="contact_us.html">Contact Us</a>
+
+  </nav>
+</header>
+
+<!-- ================= PAGE CONTENT ================= -->
+<main>
+  <section>
+    <h1>Select Your Mood</h1>
+    <p>Choose a mood to get music recommendations.</p>
+
+    <!-- Mood buttons -->
+    <button class="btn" onclick="selectMood('Happy')">Happy</button>
+    <button class="btn" onclick="selectMood('Chill')">Chill</button>
+    <button class="btn" onclick="selectMood('Sad')">Sad</button>
+    <button class="btn" onclick="selectMood('Energetic')">Energetic</button>
+
+    <!-- API results will appear here -->
+    <div id="playlistGrid"></div>
+  </section>
+</main>
+
+<!-- Link to JavaScript (must be at the bottom) -->
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
